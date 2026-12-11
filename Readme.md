@@ -4,6 +4,9 @@
 
 # Multilingual Plugin
 
+> [!NOTE]
+> This plugin is archived because its functionality has been moved to Flotiq's core. You can still use it as an inspiration for your own plugins.
+
 ## Overview
 
 Multilingual Plugin is an advanced plugin that allows easy addition and management of translations while editing objects. It supports multiple languages and enables users to define and manage their own language sets.
